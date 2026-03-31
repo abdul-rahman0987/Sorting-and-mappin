@@ -1,0 +1,36 @@
+    <!DOCTYPE html>
+    <html>
+        <body style="font-family: Arial, Helvetica, sans-serif;">
+            <h2 style="text-align: center;">JS Array Sort</h2>
+            <button onclick="ascending()">Ascending</button>
+            <button onclick="descending()">Descending</button>           
+            <p id="demo"></p>
+            <p id="product value"></p>
+
+            
+            <script>
+            var num=[10,34,78,90,56,71,32];
+            document.getElementById("demo").innerHTML= num;
+
+            function ascending(){
+                num.sort(function(a,b){return a-b});
+                document.getElementById("demo").innerHTML= num;
+            }
+
+
+            function descending() {
+                    num.sort(function (a, b) { return b-a});
+                    document.getElementById("demo").innerHTML = num;
+                }
+
+                function myfunction(num){
+                    return num*10;
+
+                }
+
+                var newarray= num.map(myfunction);
+                document.getElementById("product value").innerHTML= newarray;
+
+            </script>
+        </body>
+    </html>
